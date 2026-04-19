@@ -1,0 +1,115 @@
+E:\wm3\watermarks3>python lab3_variant16.py tank.tiff lab3_output/
+=================================================================
+  ЛР 3 — Вариант 16: Исследование стойкости СВИ
+  Искажения: CyclicShift · RotRest · Median · WhNoise
+  Доп.: Beta: Laplace
+=================================================================
+
+[1] Загрузка: tank.tiff
+    Размер: (512, 512)
+
+[2] Автоподбор alpha (PSNR > 30 дБ, макс. ρ)...
+    alpha* = 0.3519  PSNR = 54.10 дБ  ρ = 0.7058
+
+[3] Встраивание (базовая СВИ)...
+    PSNR = 54.10 дБ  |  ρ (без искажений) = 0.7058
+
+[4] Встраивание (Beta: Laplace)...
+    PSNR = 81.17 дБ  |  ρ (без искажений) = 0.7058
+
+[Искажение] CyclicShift
+  --- Базовая СВИ ---
+  CyclicShift   param=  0.100  ρ=0.7058  PSNR=17.6 дБ
+  CyclicShift   param=  0.200  ρ=0.7058  PSNR=17.3 дБ
+  CyclicShift   param=  0.300  ρ=0.7058  PSNR=17.5 дБ
+  CyclicShift   param=  0.400  ρ=0.7058  PSNR=17.3 дБ
+  CyclicShift   param=  0.500  ρ=0.7058  PSNR=16.9 дБ
+  CyclicShift   param=  0.600  ρ=0.7058  PSNR=17.3 дБ
+  CyclicShift   param=  0.700  ρ=0.7058  PSNR=17.5 дБ
+  CyclicShift   param=  0.800  ρ=0.7058  PSNR=17.3 дБ
+  CyclicShift   param=  0.900  ρ=0.7058  PSNR=17.6 дБ
+  --- Beta: Laplace ---
+  CyclicShift   param=  0.100  ρ=0.7058  PSNR=17.6 дБ
+  CyclicShift   param=  0.200  ρ=0.7058  PSNR=17.3 дБ
+  CyclicShift   param=  0.300  ρ=0.7058  PSNR=17.5 дБ
+  CyclicShift   param=  0.400  ρ=0.7058  PSNR=17.3 дБ
+  CyclicShift   param=  0.500  ρ=0.7058  PSNR=16.9 дБ
+  CyclicShift   param=  0.600  ρ=0.7058  PSNR=17.3 дБ
+  CyclicShift   param=  0.700  ρ=0.7058  PSNR=17.5 дБ
+  CyclicShift   param=  0.800  ρ=0.7058  PSNR=17.3 дБ
+  CyclicShift   param=  0.900  ρ=0.7058  PSNR=17.6 дБ
+
+[Искажение] RotRest
+  --- Базовая СВИ ---
+  RotRest       param=  0.000  ρ=0.5944  PSNR=52.9 дБ
+  RotRest       param=  7.000  ρ=0.1293  PSNR=36.7 дБ
+  RotRest       param= 14.000  ρ=0.1390  PSNR=36.8 дБ
+  RotRest       param= 21.000  ρ=0.0351  PSNR=37.0 дБ
+  RotRest       param= 28.000  ρ=0.0297  PSNR=37.1 дБ
+  RotRest       param= 35.000  ρ=0.0402  PSNR=37.2 дБ
+  RotRest       param= 42.000  ρ=0.0364  PSNR=37.3 дБ
+  --- Beta: Laplace ---
+  RotRest       param=  0.000  ρ=0.4691  PSNR=51.3 дБ
+  RotRest       param=  7.000  ρ=0.1018  PSNR=36.7 дБ
+  RotRest       param= 14.000  ρ=0.1058  PSNR=36.8 дБ
+  RotRest       param= 21.000  ρ=0.0259  PSNR=37.0 дБ
+  RotRest       param= 28.000  ρ=0.0238  PSNR=37.1 дБ
+  RotRest       param= 35.000  ρ=0.0310  PSNR=37.2 дБ
+  RotRest       param= 42.000  ρ=0.0281  PSNR=37.3 дБ
+
+[Искажение] Median
+  --- Базовая СВИ ---
+  Median        param=  3.000  ρ=-0.0004  PSNR=31.0 дБ
+  Median        param=  5.000  ρ=-0.0019  PSNR=28.6 дБ
+  Median        param=  7.000  ρ=-0.0062  PSNR=27.3 дБ
+  Median        param=  9.000  ρ=-0.0073  PSNR=26.4 дБ
+  Median        param= 11.000  ρ=-0.0082  PSNR=25.7 дБ
+  Median        param= 13.000  ρ=-0.0066  PSNR=25.2 дБ
+  Median        param= 15.000  ρ=-0.0078  PSNR=24.8 дБ
+  --- Beta: Laplace ---
+  Median        param=  3.000  ρ=-0.0005  PSNR=31.0 дБ
+  Median        param=  5.000  ρ=-0.0023  PSNR=28.6 дБ
+  Median        param=  7.000  ρ=-0.0052  PSNR=27.3 дБ
+  Median        param=  9.000  ρ=-0.0054  PSNR=26.4 дБ
+  Median        param= 11.000  ρ=-0.0072  PSNR=25.7 дБ
+  Median        param= 13.000  ρ=-0.0072  PSNR=25.2 дБ
+  Median        param= 15.000  ρ=-0.0073  PSNR=24.8 дБ
+
+[Искажение] WhNoise
+  --- Базовая СВИ ---
+  WhNoise       param=400.000  ρ=0.0046  PSNR=22.1 дБ
+  WhNoise       param=500.000  ρ=0.0041  PSNR=21.2 дБ
+  WhNoise       param=600.000  ρ=0.0038  PSNR=20.4 дБ
+  WhNoise       param=700.000  ρ=0.0035  PSNR=19.7 дБ
+  WhNoise       param=800.000  ρ=0.0034  PSNR=19.1 дБ
+  WhNoise       param=900.000  ρ=0.0032  PSNR=18.6 дБ
+  WhNoise       param=1000.000  ρ=0.0031  PSNR=18.2 дБ
+  --- Beta: Laplace ---
+  WhNoise       param=400.000  ρ=0.0020  PSNR=22.1 дБ
+  WhNoise       param=500.000  ρ=0.0020  PSNR=21.2 дБ
+  WhNoise       param=600.000  ρ=0.0020  PSNR=20.4 дБ
+  WhNoise       param=700.000  ρ=0.0020  PSNR=19.7 дБ
+  WhNoise       param=800.000  ρ=0.0020  PSNR=19.1 дБ
+  WhNoise       param=900.000  ρ=0.0021  PSNR=18.6 дБ
+  WhNoise       param=1000.000  ρ=0.0021  PSNR=18.2 дБ
+
+=================================================================
+  ИТОГОВАЯ ТАБЛИЦА СТОЙКОСТИ (среднее ρ по параметрам)
+=================================================================
+  Искажение         Базовая (ср.ρ)   Laplace (ср.ρ)
+-------------------------------------------------------
+  CyclicShift               0.7058           0.7058
+  RotRest                   0.1435           0.1122
+  Median                   -0.0055          -0.0050
+  WhNoise                   0.0037           0.0020
+=================================================================
+
+[Графики]
+
+[График] Сохранён: lab3_output/lab3_robustness.png
+  Сохранён: lab3_output/lab3_cyclicshift.png
+  Сохранён: lab3_output/lab3_rotrest.png
+  Сохранён: lab3_output/lab3_median.png
+  Сохранён: lab3_output/lab3_whnoise.png
+
+✓ Готово. Файлы в: lab3_output//
